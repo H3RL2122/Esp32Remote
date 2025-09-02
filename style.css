@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 50px;
+  background-color: #f0f0f0;
+}
+
+h1 {
+  color: #333;
+}
+
+.buttons {
+  margin: 20px;
+}
+
+.btn {
+  padding: 20px 40px;
+  font-size: 20px;
+  border-radius: 12px;
+  margin: 10px;
+  cursor: pointer;
+  border: none;
+  color: white;
+}
+
+.on {
+  background-color: green;
+}
+
+.off {
+  background-color: red;
+}
+
+#estado {
+  font-weight: bold;
+}
